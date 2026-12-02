@@ -1,0 +1,13 @@
+# Garante quebras de linha LF no Linux/Makefile/scripts em dual boot Windows <-> Linux
+*.c text eol=lf
+*.h text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+Makefile text eol=lf
+
+# Protege arquivos binarios de teste (mesmo os que possuem extensao .txt!)
+*.eachunk binary
+*.bin binary
+**/Dump*.txt binary
+**/comandos.txt binary

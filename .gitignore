@@ -1,0 +1,11 @@
+# Binarios compilados
+eachunks17071082
+*.exe
+*.o
+*.out
+
+# Saidas temporarias de testes e benchmarks
+saida_*.eachunk
+*.tmp.eachunk
+resultados_benchmark/
+__pycache__/
